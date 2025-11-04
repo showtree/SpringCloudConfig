@@ -1,0 +1,46 @@
+# Ignore Maven target directory
+target/
+
+# Ignore IDE files
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.settings/
+.project
+.classpath
+
+# Ignore OS files
+.DS_Store
+Thumbs.db
+
+# Ignore logs
+*.log
+logs/
+
+# Ignore application logs for production
+application.log*
+
+# Ignore temporary files
+*.tmp
+*.temp
+
+# Ignore database files for development
+*.db
+*.h2.db
+
+# Ignore configuration files with sensitive data
+application-prod.properties
+application-local.properties
+
+# Ignore node_modules (if using frontend build tools)
+node_modules/
+
+# Ignore build artifacts
+build/
+dist/
+
+# Ignore Spring Boot specific
+spring-boot-app.log
+application.pid
